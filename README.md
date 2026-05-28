@@ -11,7 +11,7 @@
 
 * 🎓 Graduando em Bacharelado em Sistemas de Informação no Centro de Informática da UFPE (CIn/UFPE), com previsão de formação para 2028.2.
 * 💼 Atuei como Desenvolvedor Full Stack na CITi (Empresa Júnior), trabalhando com aplicações web escaláveis, refatoração de sistemas para produção e APIs RESTful.
-* 🏫 Ja fui Monitor de Introdução à Programação na UFPE, auxiliando estudantes com lógica de programação e Python.
+* 🏫 Já fui Monitor de Introdução à Programação na UFPE, auxiliando estudantes com lógica de programação e Python.
 * 🌍 Tenho muito interesse em construir soluções de impacto social 
 * 🗣️ Idiomas: Português (Nativo), Inglês (Avançado) e Espanhol (Básico).
 
